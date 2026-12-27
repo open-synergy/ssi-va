@@ -528,6 +528,13 @@ msgid "Format"
 msgstr ""
 
 #. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+
+#. module: ssi_va
 #: model_terms:ir.ui.view,arch_db:ssi_va.va_generator_view_form
 msgid "Generate Export File"
 msgstr ""
@@ -992,6 +999,16 @@ msgid ""
 msgstr ""
 
 #. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
+msgstr ""
+
+#. module: ssi_va
 #: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__partner_python_code
 #: model_terms:ir.ui.view,arch_db:ssi_va.va_generator_type_view_form
 msgid "Partner Resolution Python Code"
@@ -1397,6 +1414,16 @@ msgstr ""
 #: model:ir.model.fields,help:ssi_va.field_va_generator_exporter__website_message_ids
 #: model:ir.model.fields,help:ssi_va.field_va_generator_type__website_message_ids
 msgid "Website communication history"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
 msgstr ""
 
 #. module: ssi_va
