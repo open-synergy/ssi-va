@@ -1,0 +1,1433 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_va
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: id\n"
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_code__va_biller_id
+msgid "# Biller"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__name
+msgid "# Document"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant_code__va_biller_merchant_id
+msgid "# Merchant"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_account_setup_bank_manual_config__va_generator_id
+#: model:ir.model.fields,field_description:ssi_va.field_res_partner_bank__va_generator_id
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_source_data__va_generator_id
+msgid "# VA Generator"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__message_needaction
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__message_needaction
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__message_needaction
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__message_needaction
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__active
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__active
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__active
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__active
+msgid "Active"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__active_approval_ids
+msgid "Active Approvals"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__active_approver_partner_ids
+msgid "Active Partners"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__active_approver_user_ids
+msgid "Active Users"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__activity_ids
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__activity_ids
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__activity_ids
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__activity_ids
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__activity_exception_decoration
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__activity_state
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__activity_state
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__activity_state
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__activity_state
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__activity_type_icon
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: ssi_va
+#: model_terms:ir.ui.view,arch_db:ssi_va.view_model_form
+msgid "Add Generate VA Wizard"
+msgstr ""
+
+#. module: ssi_va
+#: model:res.groups,name:ssi_va.va_generator_all_group
+msgid "All"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__allowed_policy_template_ids
+msgid "Allowed Policy Templates"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator_source_data__existing_bank_account_ids
+msgid ""
+"Already-existing bank account(s) that collide with one or more of this "
+"line's computed Virtual Account number(s) (same sanitized account number and"
+" company), causing that number to be skipped instead of generating a "
+"duplicate."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator__approval_template_id
+msgid "Approval Configuration"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__approval_template_id
+msgid "Approval Template"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__approval_ids
+msgid "Approvals"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator__approve_ok
+msgid ""
+"Approve policy\n"
+"\n"
+"* If active user can see and execute 'Approve' button"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__approved
+msgid "Approved"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__message_attachment_count
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_generate_va__bank_id
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_code__bank_id
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant_code__bank_id
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__bank_id
+#: model_terms:ir.ui.view,arch_db:ssi_va.va_generator_view_search
+msgid "Bank"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_generate_va__usage_id
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__usage_id
+msgid "Bank Account Usage"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model,name:ssi_va.model_res_partner_bank
+msgid "Bank Accounts"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__bank_code_ids
+#: model_terms:ir.ui.view,arch_db:ssi_va.va_biller_view_form
+msgid "Bank Codes"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_biller_merchant_code__bank_id
+msgid ""
+"Bank associated with the selected biller-bank code. Automatically follows "
+"the bank of the selected biller bank code."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_biller_code__bank_id
+msgid "Bank that issued the biller code for this Virtual Account."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_generate_va__bank_id
+msgid ""
+"Bank the generated Virtual Account numbers are for. Restricts the selectable"
+" Biller to those holding a Virtual Account code for this bank, and is "
+"carried over to the resulting va_generator document, which in turn restricts"
+" the generated Virtual Account bank accounts to this bank only."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator__bank_id
+msgid ""
+"Bank this generation batch is for. Restricts the selectable Biller to those "
+"holding a Virtual Account code for this bank, and restricts generated "
+"Virtual Account bank accounts to this bank only, even when the "
+"biller/merchant also holds codes for other banks."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_generate_va__biller_id
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__biller_id
+#: model_terms:ir.ui.view,arch_db:ssi_va.va_generator_view_search
+msgid "Biller"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant_code__biller_id
+msgid "Biller Bank Code"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_code__biller_code
+msgid "Biller Code"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__biller_code_ids
+#: model_terms:ir.ui.view,arch_db:ssi_va.va_biller_merchant_view_form
+msgid "Biller Codes"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.ui.menu,name:ssi_va.va_biller_merchant_menu
+msgid "Biller Merchants"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_biller_code__biller_code
+msgid ""
+"Biller code issued by the bank, used when generating Virtual Account numbers"
+" for this bank."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_biller_code__va_biller_id
+msgid "Biller that owns this bank-specific Virtual Account code."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_generate_va__biller_id
+msgid "Biller the generated Virtual Account numbers are for."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator__biller_id
+msgid ""
+"Biller this generation batch is for. Determines the biller code(s) used when"
+" composing generated Virtual Account numbers."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_biller_merchant_code__biller_id
+msgid ""
+"Biller-bank code line that this merchant code is registered for. The bank is"
+" automatically derived from this selection."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.ui.menu,name:ssi_va.va_biller_menu
+msgid "Billers"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields.selection,name:ssi_va.selection__va_generator_exporter__format__csv
+msgid "CSV"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__csv_delimiter
+msgid "CSV Delimiter"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__approve_ok
+msgid "Can Approve"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__cancel_ok
+msgid "Can Cancel"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__confirm_ok
+msgid "Can Confirm"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__done_ok
+msgid "Can Finished"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__manual_number_ok
+msgid "Can Input Manual Document Number"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__reject_ok
+msgid "Can Reject"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__restart_ok
+msgid "Can Restart"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__restart_approval_ok
+msgid "Can Restart Approval"
+msgstr ""
+
+#. module: ssi_va
+#: model_terms:ir.ui.view,arch_db:ssi_va.generate_va_view_form
+msgid "Cancel"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__cancel_reason_id
+msgid "Cancel Reason"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator__cancel_ok
+msgid ""
+"Cancel policy\n"
+"\n"
+"* If active user can see and execute 'Cancel' button"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__code
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__code
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__code
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__code
+msgid "Code"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator_exporter__csv_delimiter
+msgid "Column delimiter used when format is CSV. Ignored when format is XLSX."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__company_id
+#: model:res.groups,name:ssi_va.va_generator_company_group
+msgid "Company"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__company_partner_id
+msgid "Company Partner"
+msgstr ""
+
+#. module: ssi_va
+#: model:res.groups,name:ssi_va.va_generator_company_child_group
+msgid "Company and All Child Companies"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator__company_id
+msgid ""
+"Company that own the document\n"
+"\n"
+"* Automatically filled with user's company.\n"
+"  Default company can be changed"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator__confirm_ok
+msgid ""
+"Confirm policy\n"
+"\n"
+"* If active user can see and execute 'Confirm' button"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_generate_va__create_uid
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__create_uid
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_code__create_uid
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__create_uid
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant_code__create_uid
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__create_uid
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__create_uid
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_source_data__create_uid
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_generate_va__create_date
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__create_date
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_code__create_date
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__create_date
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant_code__create_date
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__create_date
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__create_date
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_source_data__create_date
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator_source_data__res_id
+msgid "Database ID of the source record within Source Model."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_biller_code__sequence
+msgid "Determines the display order of bank codes within a biller."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_biller_merchant_code__sequence
+msgid "Determines the display order of biller codes within a merchant."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_generate_va__display_name
+#: model:ir.model.fields,field_description:ssi_va.field_ir_model__display_name
+#: model:ir.model.fields,field_description:ssi_va.field_res_partner_bank__display_name
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__display_name
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_code__display_name
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__display_name
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant_code__display_name
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__display_name
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__display_name
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_source_data__display_name
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator__done_ok
+msgid ""
+"Done policy\n"
+"\n"
+"* If active user can see and execute 'Done' button"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_source_data__existing_bank_account_ids
+msgid "Existing Bank Accounts"
+msgstr ""
+
+#. module: ssi_va
+#: model_terms:ir.ui.view,arch_db:ssi_va.va_generator_exporter_view_form
+msgid "Export Configuration"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_generate_va__exporter_id
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__exporter_id
+msgid "Exporter"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator_exporter__format
+msgid ""
+"File format produced by generate_file(). This only determines how the rows "
+"computed by python_code are serialized - it does not affect python_code "
+"itself."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__message_follower_ids
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__message_channel_ids
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__message_channel_ids
+msgid "Followers (Channels)"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__message_partner_ids
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_biller__activity_type_icon
+#: model:ir.model.fields,help:ssi_va.field_va_biller_merchant__activity_type_icon
+#: model:ir.model.fields,help:ssi_va.field_va_generator__activity_type_icon
+#: model:ir.model.fields,help:ssi_va.field_va_generator_exporter__activity_type_icon
+#: model:ir.model.fields,help:ssi_va.field_va_generator_type__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__format
+msgid "Format"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+
+#. module: ssi_va
+#: model_terms:ir.ui.view,arch_db:ssi_va.va_generator_view_form
+msgid "Generate Export File"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/ir_model.py:0
+#: code:addons/ssi_va/wizards/generate_va.py:0
+#: model:ir.actions.act_window,name:ssi_va.generate_va_action
+#: model_terms:ir.ui.view,arch_db:ssi_va.generate_va_view_form
+#, python-format
+msgid "Generate VA"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/ir_model.py:0
+#, python-format
+msgid "Generate VA #%s"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model,name:ssi_va.model_generate_va
+msgid "Generate Virtual Account"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields.selection,name:ssi_va.selection__va_generator_source_data__generation_state__generated
+msgid "Generated"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__bank_account_ids
+#: model_terms:ir.ui.view,arch_db:ssi_va.va_generator_view_form
+msgid "Generated Bank Accounts"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_source_data__generation_state
+msgid "Generation Status"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.ui.menu,name:ssi_va.va_generator_exporter_menu
+msgid "Generator Exporters"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_generate_va__type_id
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__type_id
+#: model_terms:ir.ui.view,arch_db:ssi_va.va_generator_view_search
+msgid "Generator Type"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.ui.menu,name:ssi_va.va_generator_type_menu
+msgid "Generator Types"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator__type_id
+msgid ""
+"Generator type whose python_code computes the unique VA code appended to the"
+" biller/merchant code for every generated Virtual Account number."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_generate_va__type_id
+msgid ""
+"Generator type whose python_code computes the unique VA code. Generator "
+"types restricted to a model different from the model this wizard is launched"
+" from are rejected when Generate VA is pressed."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_generate_va__id
+#: model:ir.model.fields,field_description:ssi_va.field_ir_model__id
+#: model:ir.model.fields,field_description:ssi_va.field_res_partner_bank__id
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__id
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_code__id
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__id
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant_code__id
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__id
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__id
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_source_data__id
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__id
+msgid "ID"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__activity_exception_icon
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_biller__activity_exception_icon
+#: model:ir.model.fields,help:ssi_va.field_va_biller_merchant__activity_exception_icon
+#: model:ir.model.fields,help:ssi_va.field_va_generator__activity_exception_icon
+#: model:ir.model.fields,help:ssi_va.field_va_generator_exporter__activity_exception_icon
+#: model:ir.model.fields,help:ssi_va.field_va_generator_type__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_biller__message_needaction
+#: model:ir.model.fields,help:ssi_va.field_va_biller__message_unread
+#: model:ir.model.fields,help:ssi_va.field_va_biller_merchant__message_needaction
+#: model:ir.model.fields,help:ssi_va.field_va_biller_merchant__message_unread
+#: model:ir.model.fields,help:ssi_va.field_va_generator__message_needaction
+#: model:ir.model.fields,help:ssi_va.field_va_generator__message_unread
+#: model:ir.model.fields,help:ssi_va.field_va_generator_exporter__message_needaction
+#: model:ir.model.fields,help:ssi_va.field_va_generator_exporter__message_unread
+#: model:ir.model.fields,help:ssi_va.field_va_generator_type__message_needaction
+#: model:ir.model.fields,help:ssi_va.field_va_generator_type__message_unread
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_biller__message_has_error
+#: model:ir.model.fields,help:ssi_va.field_va_biller_merchant__message_has_error
+#: model:ir.model.fields,help:ssi_va.field_va_generator__message_has_error
+#: model:ir.model.fields,help:ssi_va.field_va_generator_exporter__message_has_error
+#: model:ir.model.fields,help:ssi_va.field_va_generator_type__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__message_is_follower
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__message_is_follower
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__message_is_follower
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__message_is_follower
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_generate_va____last_update
+#: model:ir.model.fields,field_description:ssi_va.field_ir_model____last_update
+#: model:ir.model.fields,field_description:ssi_va.field_res_partner_bank____last_update
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller____last_update
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_code____last_update
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant____last_update
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant_code____last_update
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator____last_update
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter____last_update
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_source_data____last_update
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type____last_update
+msgid "Last Modified on"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_generate_va__write_uid
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__write_uid
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_code__write_uid
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__write_uid
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant_code__write_uid
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__write_uid
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__write_uid
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_source_data__write_uid
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_generate_va__write_date
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__write_date
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_code__write_date
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__write_date
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant_code__write_date
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__write_date
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__write_date
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_source_data__write_date
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_generate_va__exporter_id
+msgid ""
+"Layout and file format carried over to the resulting va_generator document. "
+"Left empty, the resulting document is created with no exporter set, and its "
+"export file can only be generated after an exporter is filled in on the "
+"document itself."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator__exporter_id
+msgid ""
+"Layout and file format used when generating the export file for this "
+"document. Left editable in the done state as well, so a document that "
+"already reached done without one set can still be fixed without cancelling "
+"it (cancelling would delete every generated Virtual Account)."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_biller__bank_code_ids
+msgid ""
+"List of biller codes issued by each bank for this biller. Used as reference "
+"data when generating Virtual Account numbers."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_biller_merchant__biller_code_ids
+msgid ""
+"List of merchant codes registered for each biller-bank combination. Used as "
+"reference data when generating Virtual Account numbers."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__message_main_attachment_id
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__message_main_attachment_id
+msgid "Main Attachment"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator__manual_number_ok
+msgid ""
+"Manual number assignment policy\n"
+"\n"
+"* If active user can edit document number"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_biller__active
+#: model:ir.model.fields,help:ssi_va.field_va_biller_merchant__active
+#: model:ir.model.fields,help:ssi_va.field_va_generator_exporter__active
+#: model:ir.model.fields,help:ssi_va.field_va_generator_type__active
+msgid ""
+"Master data status\n"
+"\n"
+"* Inactive data can not be selected when creating new transaction\n"
+"* Transaction with inactive master data can still be viewed\n"
+"* Set master data as inactive if master data no longger needed,\n"
+"but master data already used on transaction"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_biller__code
+#: model:ir.model.fields,help:ssi_va.field_va_biller_merchant__code
+#: model:ir.model.fields,help:ssi_va.field_va_generator_exporter__code
+#: model:ir.model.fields,help:ssi_va.field_va_generator_type__code
+msgid ""
+"Master data unique identifier.\n"
+"\n"
+"* Fill with '/' if You do not need unique identifier\n"
+"* Click 'Generate Code' button to automatically assign code.\n"
+"  Sequence template mush be set to perform this action\n"
+"  Only master data with '/' code will be assign automatic code"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_generate_va__merchant_id
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__merchant_id
+msgid "Merchant"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant_code__merchant_code
+msgid "Merchant Code"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_biller_merchant_code__merchant_code
+msgid ""
+"Merchant code registered for the selected biller-bank combination, used when"
+" generating Virtual Account numbers for this merchant."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_biller_merchant_code__va_biller_merchant_id
+msgid "Merchant that owns this biller-bank-specific merchant code."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__message_has_error
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__message_has_error
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__message_has_error
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__message_has_error
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__message_ids
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__message_ids
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__message_ids
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__message_ids
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_source_data__model_name
+msgid "Model"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator_type__model_id
+msgid ""
+"Model this generator type is restricted to. When set, this generator type is"
+" only selectable from the VA generation wizard when run from this model. "
+"Left empty, it is available for all models."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model,name:ssi_va.model_ir_model
+msgid "Models"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__my_activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__name
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__name
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__name
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__name
+msgid "Name"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__need_validation
+msgid "Need Validation"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__activity_date_deadline
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__activity_summary
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__activity_summary
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__activity_summary
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__activity_summary
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__activity_type_id
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__activity_type_id
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__activity_type_id
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__activity_type_id
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__next_approval_ids
+msgid "Next Approvals"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__note
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__note
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__note
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__note
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__note
+msgid "Note"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__message_needaction_counter
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__num_of_skipped_source_data
+msgid "Number of Skipped Source Data"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__message_has_error_counter
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_biller__message_needaction_counter
+#: model:ir.model.fields,help:ssi_va.field_va_biller_merchant__message_needaction_counter
+#: model:ir.model.fields,help:ssi_va.field_va_generator__message_needaction_counter
+#: model:ir.model.fields,help:ssi_va.field_va_generator_exporter__message_needaction_counter
+#: model:ir.model.fields,help:ssi_va.field_va_generator_type__message_needaction_counter
+msgid "Number of messages which requires an action"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_biller__message_has_error_counter
+#: model:ir.model.fields,help:ssi_va.field_va_biller_merchant__message_has_error_counter
+#: model:ir.model.fields,help:ssi_va.field_va_generator__message_has_error_counter
+#: model:ir.model.fields,help:ssi_va.field_va_generator_exporter__message_has_error_counter
+#: model:ir.model.fields,help:ssi_va.field_va_generator_type__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator__num_of_skipped_source_data
+msgid ""
+"Number of source data lines whose Virtual Account number(s) already existed "
+"as a bank account, and were therefore skipped instead of generating a "
+"duplicate."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_biller__message_unread_counter
+#: model:ir.model.fields,help:ssi_va.field_va_biller_merchant__message_unread_counter
+#: model:ir.model.fields,help:ssi_va.field_va_generator__message_unread_counter
+#: model:ir.model.fields,help:ssi_va.field_va_generator_exporter__message_unread_counter
+#: model:ir.model.fields,help:ssi_va.field_va_generator_type__message_unread_counter
+msgid "Number of unread messages"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_generate_va__merchant_id
+msgid ""
+"Optional merchant under the selected biller. Only merchants that have a "
+"biller code registered for the selected biller are offered. Left empty, "
+"Virtual Account numbers are generated at biller level."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator__merchant_id
+msgid ""
+"Optional merchant under the selected biller. When set, Virtual Account "
+"numbers are generated at merchant level using the merchant code registered "
+"for the selected biller. Left empty, Virtual Account numbers are generated "
+"at biller level."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator_source_data__generation_state
+msgid ""
+"Outcome of Virtual Account generation for this line. Pending = not evaluated"
+" yet (before confirm). To Generate = evaluated at confirm, at least one "
+"Virtual Account number does not exist yet. Skipped = every Virtual Account "
+"number computed for this line already exists as a bank account, so none was "
+"(or will be) created for it. Generated = at least one bank account was "
+"actually created for this line when the document reached done."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__partner_python_code
+#: model_terms:ir.ui.view,arch_db:ssi_va.va_generator_type_view_form
+msgid "Partner Resolution Python Code"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields.selection,name:ssi_va.selection__va_generator_source_data__generation_state__pending
+msgid "Pending"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__policy_template_id
+msgid "Policy Template"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__python_code
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__python_code
+#: model_terms:ir.ui.view,arch_db:ssi_va.va_generator_exporter_view_form
+#: model_terms:ir.ui.view,arch_db:ssi_va.va_generator_type_view_form
+msgid "Python Code"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator_exporter__python_code
+msgid ""
+"Python code executed via safe_eval to compute the rows to export. The code "
+"must assign the resulting data to the variable 'result' as a list where each"
+" item is a list or tuple representing one row (the first row is usually the "
+"header, but that is up to the snippet)."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator_type__python_code
+msgid ""
+"Python code executed via safe_eval to compute the unique VA code. The code "
+"must assign the resulting code (a string) to the variable 'result'."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator_type__partner_python_code
+msgid ""
+"Python code executed via safe_eval to resolve the res.partner record Virtual"
+" Account numbers are generated for, out of the current source data line "
+"('source_data', a va_generator.source_data record). The code must assign the"
+" resulting record (exactly one res.partner) to the variable 'result'."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator_source_data__source_data_id
+msgid ""
+"Read-only reference to the source record, derived from Source Model and "
+"Source Record ID. Used for display/navigation purposes only."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator__reject_ok
+msgid ""
+"Reject policy\n"
+"\n"
+"* If active user can see and execute 'Reject' button"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__rejected
+msgid "Rejected"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__user_id
+msgid "Responsible"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__activity_user_id
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__activity_user_id
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__activity_user_id
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__activity_user_id
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator__restart_approval_ok
+msgid ""
+"Restart approval policy\n"
+"\n"
+"* If active user can see and execute 'Restart Approval' button"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator__restart_ok
+msgid ""
+"Restart policy\n"
+"\n"
+"* If active user can see and execute 'Restart' button"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__model_id
+msgid "Restrict to Model"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__reviewer_id
+msgid "Reviewer"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_code__sequence
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant_code__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields.selection,name:ssi_va.selection__va_generator_source_data__generation_state__skipped
+msgid "Skipped"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__source_data_ids
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_source_data__source_data_id
+#: model_terms:ir.ui.view,arch_db:ssi_va.va_generator_view_form
+msgid "Source Data"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_source_data__model_id
+msgid "Source Model"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_source_data__res_id
+msgid "Source Record ID"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator__source_data_ids
+msgid ""
+"Source records (e.g. partners) that Virtual Account numbers are generated "
+"for. Populated through a dedicated wizard (implemented separately) or "
+"directly via ORM — not meant to be filled in manually by the user."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__state
+msgid "State"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_biller__activity_state
+#: model:ir.model.fields,help:ssi_va.field_va_biller_merchant__activity_state
+#: model:ir.model.fields,help:ssi_va.field_va_generator__activity_state
+#: model:ir.model.fields,help:ssi_va.field_va_generator_exporter__activity_state
+#: model:ir.model.fields,help:ssi_va.field_va_generator_type__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator_source_data__model_id
+msgid ""
+"Technical model of the source record that Virtual Account numbers are "
+"generated for."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator_source_data__model_name
+msgid ""
+"Technical name of the source model, derived from Source Model. Used to "
+"resolve the source record."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields.selection,name:ssi_va.selection__va_generator_source_data__generation_state__to_generate
+msgid "To Generate"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator__name
+msgid ""
+"Transaction/document number\n"
+"\n"
+"* Unique indentifer of transaction\n"
+"* Leave '/' to automatically generate number\n"
+"* Change '/' into any number/identifier to manually assign number.\n"
+"  Manual number assignment can be done in 'Draft' state\n"
+"  Only user with 'Can Manualy Assign Number' policy can manually assign number.\n"
+"* Transaction with number other than '/' can not be deleted."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_biller__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_va.field_va_biller_merchant__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_va.field_va_generator__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_va.field_va_generator_exporter__activity_exception_decoration
+#: model:ir.model.fields,help:ssi_va.field_va_generator_type__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__message_unread
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__message_unread
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__message_unread
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__message_unread
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__message_unread
+msgid "Unread Messages"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__message_unread_counter
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__message_unread_counter
+msgid "Unread Messages Counter"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_generate_va__usage_id
+msgid ""
+"Usage/purpose carried over to the resulting va_generator document, which in "
+"turn copies it to every generated res.partner.bank. Left empty, the "
+"resulting document is created with no usage set."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator__usage_id
+msgid ""
+"Usage/purpose copied to every res.partner.bank generated by this document. "
+"Optional - left empty, generated bank accounts are created with no usage "
+"set."
+msgstr ""
+
+#. module: ssi_va
+#: model:res.groups,name:ssi_va.va_generator_user_group
+msgid "User"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator__user_id
+msgid ""
+"User that responsible for document\n"
+"\n"
+"* Create user can be different with responsible user\n"
+"* Automatically filled with user that initiate document creation.\n"
+"  Default responsible can be changed."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator__reviewer_id
+msgid ""
+"User that responsible to review document\n"
+"\n"
+"* Unless it configured to approve reviewer does not equal to approver"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator__active_approver_user_ids
+msgid "Users that can approve/reject document"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.ui.menu,name:ssi_va.va_generator_menu
+msgid "VA Generators"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_source_data__acc_number
+msgid "VA Number"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_account_setup_bank_manual_config__va_generator_id
+#: model:ir.model.fields,help:ssi_va.field_res_partner_bank__va_generator_id
+msgid ""
+"VA generator document that created this bank account, if any. Empty for bank"
+" accounts created manually or by other means."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator_source_data__va_generator_id
+msgid "VA generator document that this source data line belongs to."
+msgstr ""
+
+#. module: ssi_va
+#: model:res.groups,name:ssi_va.va_generator_validator_group
+msgid "Validator"
+msgstr ""
+
+#. module: ssi_va
+#: model:res.groups,name:ssi_va.va_generator_viewer_group
+msgid "Viewer"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.ui.menu,name:ssi_va.menu_virtual_account_configuration
+msgid "Virtual Account"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model,name:ssi_va.model_va_biller
+#: model:res.groups,name:ssi_va.va_biller_group
+msgid "Virtual Account Biller"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model,name:ssi_va.model_va_biller_code
+msgid "Virtual Account Biller - Bank Code"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model,name:ssi_va.model_va_biller_merchant
+#: model:res.groups,name:ssi_va.va_biller_merchant_group
+msgid "Virtual Account Biller Merchant"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model,name:ssi_va.model_va_biller_merchant_code
+msgid "Virtual Account Biller Merchant - Code"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.actions.act_window,name:ssi_va.va_biller_merchant_action
+msgid "Virtual Account Biller Merchants"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.actions.act_window,name:ssi_va.va_biller_action
+msgid "Virtual Account Billers"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model,name:ssi_va.model_va_generator
+#: model:ir.module.category,name:ssi_va.va_generator_data_ownership_module_category
+#: model:ir.module.category,name:ssi_va.va_generator_workflow_module_category
+msgid "Virtual Account Generator"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model,name:ssi_va.model_va_generator_source_data
+msgid "Virtual Account Generator - Source Data"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model,name:ssi_va.model_va_generator_exporter
+#: model:res.groups,name:ssi_va.va_generator_exporter_group
+msgid "Virtual Account Generator Exporter"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.actions.act_window,name:ssi_va.va_generator_exporter_action
+msgid "Virtual Account Generator Exporters"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model,name:ssi_va.model_va_generator_type
+#: model:res.groups,name:ssi_va.va_generator_type_group
+msgid "Virtual Account Generator Type"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.actions.act_window,name:ssi_va.va_generator_type_action
+msgid "Virtual Account Generator Types"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.actions.act_window,name:ssi_va.va_generator_action
+msgid "Virtual Account Generators"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator__bank_account_ids
+msgid ""
+"Virtual Account bank accounts generated by this document once it reaches the"
+" done state."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator_source_data__acc_number
+msgid ""
+"Virtual Account number(s) computed for this line, as of the last evaluation "
+"(confirm or done). Multiple numbers (when the biller/merchant holds more "
+"than one code for the document's bank) are joined with ', '."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller__website_message_ids
+#: model:ir.model.fields,field_description:ssi_va.field_va_biller_merchant__website_message_ids
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator__website_message_ids
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_exporter__website_message_ids
+#: model:ir.model.fields,field_description:ssi_va.field_va_generator_type__website_message_ids
+msgid "Website Messages"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_biller__website_message_ids
+#: model:ir.model.fields,help:ssi_va.field_va_biller_merchant__website_message_ids
+#: model:ir.model.fields,help:ssi_va.field_va_generator__website_message_ids
+#: model:ir.model.fields,help:ssi_va.field_va_generator_exporter__website_message_ids
+#: model:ir.model.fields,help:ssi_va.field_va_generator_type__website_message_ids
+msgid "Website communication history"
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields,help:ssi_va.field_va_generator__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
+msgstr ""
+
+#. module: ssi_va
+#: model:ir.model.fields.selection,name:ssi_va.selection__va_generator_exporter__format__xlsx
+msgid "XLSX"
+msgstr ""
