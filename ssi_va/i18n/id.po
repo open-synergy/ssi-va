@@ -7,12 +7,246 @@ msgstr ""
 "Project-Id-Version: Odoo Server 14.0\n"
 "Report-Msgid-Bugs-To: \n"
 "Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"Language-Team: Indonesian <https://tutur.undagi.io/projects/ssi-va-14/ssi_va/"
+"id/>\n"
+"Language: id\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"Language: id\n"
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/va_biller_code.py:0
+#, python-format
+msgid ""
+"\n"
+"Context: Create/update Virtual Account biller bank code\n"
+"Database ID: %s\n"
+"Problem: Bank %s is already used by another bank code of biller %s\n"
+"Solution: Choose a different bank, or edit the existing bank code instead\n"
+"of adding a duplicate one\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/va_generator_source_data.py:0
+#, python-format
+msgid ""
+"\n"
+"Context: Create/update Virtual Account generator source data\n"
+"Database ID: %s\n"
+"Problem: Source record %s (ID %s) is already added to this VA generator\n"
+"Solution: Remove the duplicate source data line, or edit the existing one "
+"instead of adding a new one\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/va_biller_merchant_code.py:0
+#, python-format
+msgid ""
+"\n"
+"Context: Create/update Virtual Account merchant biller code\n"
+"Database ID: %s\n"
+"Problem: Biller bank code %s is already used by another biller code of "
+"merchant %s\n"
+"Solution: Choose a different biller bank code, or edit the existing biller "
+"code instead of adding a duplicate one\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/ir_model.py:0
+#, python-format
+msgid ""
+"\n"
+"Document Type: %s\n"
+"Context: Add Generate VA Wizard\n"
+"Database ID: %s\n"
+"Problem: Model %s is a transient model, so its records do not survive past "
+"the transaction and can never be a valid Virtual Account source\n"
+"Solution: Select a non-transient model\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/va_generator.py:0
+#, python-format
+msgid ""
+"\n"
+"Document Type: %s\n"
+"Context: Confirm document\n"
+"Database ID: %s\n"
+"Problem: Biller %s has no Virtual Account code registered for bank %s\n"
+"Solution: Register a bank code for the biller under the selected bank, or "
+"choose a different bank/biller combination\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/va_generator.py:0
+#, python-format
+msgid ""
+"\n"
+"Document Type: %s\n"
+"Context: Confirm document\n"
+"Database ID: %s\n"
+"Problem: Merchant %s has no biller code registered for biller %s\n"
+"Solution: Register a biller code for the merchant under the selected biller, "
+"or remove the merchant to generate Virtual Account numbers at biller level "
+"only\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/va_generator.py:0
+#, python-format
+msgid ""
+"\n"
+"Document Type: %s\n"
+"Context: Confirm document\n"
+"Database ID: %s\n"
+"Problem: No source data has been added\n"
+"Solution: Add at least one source data line before confirming\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/va_generator.py:0
+#, python-format
+msgid ""
+"\n"
+"Document Type: %s\n"
+"Context: Confirm document\n"
+"Database ID: %s\n"
+"Problem: Source data %s could not be resolved into a res.partner record: %s\n"
+"Solution: Fix the generator type's partner resolution Python code so it "
+"resolves this source data line into a single res.partner record\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/va_generator_type.py:0
+#, python-format
+msgid ""
+"\n"
+"Document Type: %s\n"
+"Context: Generate VA code\n"
+"Database ID: %s\n"
+"Problem: Execution of python_code failed with error: %s\n"
+"Solution: Fix python_code so it assigns a valid string to the 'result' "
+"variable\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/wizards/generate_va.py:0
+#, python-format
+msgid ""
+"\n"
+"Document Type: %s\n"
+"Context: Generate Virtual Account\n"
+"Database ID: %s\n"
+"Problem: Generator type %s is restricted to model %s, but this wizard was "
+"launched from model %s\n"
+"Solution: Select a generator type that is not restricted, or is restricted "
+"to %s\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/wizards/generate_va.py:0
+#, python-format
+msgid ""
+"\n"
+"Document Type: %s\n"
+"Context: Generate Virtual Account\n"
+"Database ID: %s\n"
+"Problem: No source model could be resolved from the context this wizard was "
+"launched from (active_model: %s)\n"
+"Solution: Launch this wizard from a list/form view action so its context "
+"carries a valid active_model\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/wizards/generate_va.py:0
+#, python-format
+msgid ""
+"\n"
+"Document Type: %s\n"
+"Context: Generate Virtual Account\n"
+"Database ID: %s\n"
+"Problem: No source record has been selected\n"
+"Solution: Select at least one record before generating Virtual Account\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/va_generator.py:0
+#, python-format
+msgid ""
+"\n"
+"Document Type: %s\n"
+"Context: Generate export file\n"
+"Database ID: %s\n"
+"Problem: Document is not in the done state\n"
+"Solution: Generate the export file only after the document reaches done\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/va_generator_exporter.py:0
+#, python-format
+msgid ""
+"\n"
+"Document Type: %s\n"
+"Context: Generate export file\n"
+"Database ID: %s\n"
+"Problem: Execution of python_code failed with error: %s\n"
+"Solution: Fix python_code so it assigns a list of list/tuple rows to the "
+"'result' variable\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/va_generator.py:0
+#, python-format
+msgid ""
+"\n"
+"Document Type: %s\n"
+"Context: Generate export file\n"
+"Database ID: %s\n"
+"Problem: No exporter has been selected\n"
+"Solution: Select an exporter before generating the export file\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/va_generator_exporter.py:0
+#, python-format
+msgid ""
+"\n"
+"Document Type: %s\n"
+"Context: Generate export file\n"
+"Database ID: %s\n"
+"Problem: python_code assigned a value to 'result' that is not a list of list/"
+"tuple rows\n"
+"Solution: Fix python_code so 'result' is a list where each item is a list or "
+"tuple\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/va_generator_type.py:0
+#, python-format
+msgid ""
+"\n"
+"Document Type: %s\n"
+"Context: Resolve source partner\n"
+"Database ID: %s\n"
+"Problem: Execution of partner_python_code failed with error: %s\n"
+"Solution: Fix partner_python_code so it assigns a single res.partner record "
+"to the 'result' variable\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/va_generator_type.py:0
+#, python-format
+msgid ""
+"\n"
+"Document Type: %s\n"
+"Context: Resolve source partner\n"
+"Database ID: %s\n"
+"Problem: partner_python_code did not return a single res.partner record "
+"(got: %s)\n"
+"Solution: Fix partner_python_code so it assigns exactly one res.partner "
+"record to the 'result' variable\n"
+msgstr ""
 
 #. module: ssi_va
 #: model:ir.model.fields,field_description:ssi_va.field_va_biller_code__va_biller_id
@@ -123,8 +357,8 @@ msgstr ""
 #: model:ir.model.fields,help:ssi_va.field_va_generator_source_data__existing_bank_account_ids
 msgid ""
 "Already-existing bank account(s) that collide with one or more of this "
-"line's computed Virtual Account number(s) (same sanitized account number and"
-" company), causing that number to be skipped instead of generating a "
+"line's computed Virtual Account number(s) (same sanitized account number and "
+"company), causing that number to be skipped instead of generating a "
 "duplicate."
 msgstr ""
 
@@ -206,10 +440,10 @@ msgstr ""
 #. module: ssi_va
 #: model:ir.model.fields,help:ssi_va.field_generate_va__bank_id
 msgid ""
-"Bank the generated Virtual Account numbers are for. Restricts the selectable"
-" Biller to those holding a Virtual Account code for this bank, and is "
-"carried over to the resulting va_generator document, which in turn restricts"
-" the generated Virtual Account bank accounts to this bank only."
+"Bank the generated Virtual Account numbers are for. Restricts the selectable "
+"Biller to those holding a Virtual Account code for this bank, and is carried "
+"over to the resulting va_generator document, which in turn restricts the "
+"generated Virtual Account bank accounts to this bank only."
 msgstr ""
 
 #. module: ssi_va
@@ -217,8 +451,8 @@ msgstr ""
 msgid ""
 "Bank this generation batch is for. Restricts the selectable Biller to those "
 "holding a Virtual Account code for this bank, and restricts generated "
-"Virtual Account bank accounts to this bank only, even when the "
-"biller/merchant also holds codes for other banks."
+"Virtual Account bank accounts to this bank only, even when the biller/"
+"merchant also holds codes for other banks."
 msgstr ""
 
 #. module: ssi_va
@@ -252,8 +486,8 @@ msgstr ""
 #. module: ssi_va
 #: model:ir.model.fields,help:ssi_va.field_va_biller_code__biller_code
 msgid ""
-"Biller code issued by the bank, used when generating Virtual Account numbers"
-" for this bank."
+"Biller code issued by the bank, used when generating Virtual Account numbers "
+"for this bank."
 msgstr ""
 
 #. module: ssi_va
@@ -269,15 +503,15 @@ msgstr ""
 #. module: ssi_va
 #: model:ir.model.fields,help:ssi_va.field_va_generator__biller_id
 msgid ""
-"Biller this generation batch is for. Determines the biller code(s) used when"
-" composing generated Virtual Account numbers."
+"Biller this generation batch is for. Determines the biller code(s) used when "
+"composing generated Virtual Account numbers."
 msgstr ""
 
 #. module: ssi_va
 #: model:ir.model.fields,help:ssi_va.field_va_biller_merchant_code__biller_id
 msgid ""
-"Biller-bank code line that this merchant code is registered for. The bank is"
-" automatically derived from this selection."
+"Biller-bank code line that this merchant code is registered for. The bank is "
+"automatically derived from this selection."
 msgstr ""
 
 #. module: ssi_va
@@ -596,16 +830,16 @@ msgstr ""
 #. module: ssi_va
 #: model:ir.model.fields,help:ssi_va.field_va_generator__type_id
 msgid ""
-"Generator type whose python_code computes the unique VA code appended to the"
-" biller/merchant code for every generated Virtual Account number."
+"Generator type whose python_code computes the unique VA code appended to the "
+"biller/merchant code for every generated Virtual Account number."
 msgstr ""
 
 #. module: ssi_va
 #: model:ir.model.fields,help:ssi_va.field_generate_va__type_id
 msgid ""
 "Generator type whose python_code computes the unique VA code. Generator "
-"types restricted to a model different from the model this wizard is launched"
-" from are rejected when Generate VA is pressed."
+"types restricted to a model different from the model this wizard is launched "
+"from are rejected when Generate VA is pressed."
 msgstr ""
 
 #. module: ssi_va
@@ -805,8 +1039,8 @@ msgstr ""
 #. module: ssi_va
 #: model:ir.model.fields,help:ssi_va.field_va_biller_merchant_code__merchant_code
 msgid ""
-"Merchant code registered for the selected biller-bank combination, used when"
-" generating Virtual Account numbers for this merchant."
+"Merchant code registered for the selected biller-bank combination, used when "
+"generating Virtual Account numbers for this merchant."
 msgstr ""
 
 #. module: ssi_va
@@ -840,9 +1074,9 @@ msgstr ""
 #. module: ssi_va
 #: model:ir.model.fields,help:ssi_va.field_va_generator_type__model_id
 msgid ""
-"Model this generator type is restricted to. When set, this generator type is"
-" only selectable from the VA generation wizard when run from this model. "
-"Left empty, it is available for all models."
+"Model this generator type is restricted to. When set, this generator type is "
+"only selectable from the VA generation wizard when run from this model. Left "
+"empty, it is available for all models."
 msgstr ""
 
 #. module: ssi_va
@@ -991,8 +1225,8 @@ msgstr ""
 #. module: ssi_va
 #: model:ir.model.fields,help:ssi_va.field_va_generator_source_data__generation_state
 msgid ""
-"Outcome of Virtual Account generation for this line. Pending = not evaluated"
-" yet (before confirm). To Generate = evaluated at confirm, at least one "
+"Outcome of Virtual Account generation for this line. Pending = not evaluated "
+"yet (before confirm). To Generate = evaluated at confirm, at least one "
 "Virtual Account number does not exist yet. Skipped = every Virtual Account "
 "number computed for this line already exists as a bank account, so none was "
 "(or will be) created for it. Generated = at least one bank account was "
@@ -1037,8 +1271,8 @@ msgstr ""
 #: model:ir.model.fields,help:ssi_va.field_va_generator_exporter__python_code
 msgid ""
 "Python code executed via safe_eval to compute the rows to export. The code "
-"must assign the resulting data to the variable 'result' as a list where each"
-" item is a list or tuple representing one row (the first row is usually the "
+"must assign the resulting data to the variable 'result' as a list where each "
+"item is a list or tuple representing one row (the first row is usually the "
 "header, but that is up to the snippet)."
 msgstr ""
 
@@ -1052,10 +1286,10 @@ msgstr ""
 #. module: ssi_va
 #: model:ir.model.fields,help:ssi_va.field_va_generator_type__partner_python_code
 msgid ""
-"Python code executed via safe_eval to resolve the res.partner record Virtual"
-" Account numbers are generated for, out of the current source data line "
-"('source_data', a va_generator.source_data record). The code must assign the"
-" resulting record (exactly one res.partner) to the variable 'result'."
+"Python code executed via safe_eval to resolve the res.partner record Virtual "
+"Account numbers are generated for, out of the current source data line "
+"('source_data', a va_generator.source_data record). The code must assign the "
+"resulting record (exactly one res.partner) to the variable 'result'."
 msgstr ""
 
 #. module: ssi_va
@@ -1200,7 +1434,8 @@ msgid ""
 "* Leave '/' to automatically generate number\n"
 "* Change '/' into any number/identifier to manually assign number.\n"
 "  Manual number assignment can be done in 'Draft' state\n"
-"  Only user with 'Can Manualy Assign Number' policy can manually assign number.\n"
+"  Only user with 'Can Manualy Assign Number' policy can manually assign "
+"number.\n"
 "* Transaction with number other than '/' can not be deleted."
 msgstr ""
 
@@ -1243,8 +1478,7 @@ msgstr ""
 #: model:ir.model.fields,help:ssi_va.field_va_generator__usage_id
 msgid ""
 "Usage/purpose copied to every res.partner.bank generated by this document. "
-"Optional - left empty, generated bank accounts are created with no usage "
-"set."
+"Optional - left empty, generated bank accounts are created with no usage set."
 msgstr ""
 
 #. module: ssi_va
@@ -1289,8 +1523,8 @@ msgstr ""
 #: model:ir.model.fields,help:ssi_va.field_account_setup_bank_manual_config__va_generator_id
 #: model:ir.model.fields,help:ssi_va.field_res_partner_bank__va_generator_id
 msgid ""
-"VA generator document that created this bank account, if any. Empty for bank"
-" accounts created manually or by other means."
+"VA generator document that created this bank account, if any. Empty for bank "
+"accounts created manually or by other means."
 msgstr ""
 
 #. module: ssi_va
@@ -1387,8 +1621,8 @@ msgstr ""
 #. module: ssi_va
 #: model:ir.model.fields,help:ssi_va.field_va_generator__bank_account_ids
 msgid ""
-"Virtual Account bank accounts generated by this document once it reaches the"
-" done state."
+"Virtual Account bank accounts generated by this document once it reaches the "
+"done state."
 msgstr ""
 
 #. module: ssi_va
