@@ -14,6 +14,220 @@ msgstr ""
 "Plural-Forms: \n"
 
 #. module: ssi_va
+#: code:addons/ssi_va/models/va_biller_code.py:0
+#, python-format
+msgid ""
+"\n"
+"Context: Create/update Virtual Account biller bank code\n"
+"Database ID: %s\n"
+"Problem: Bank %s is already used by another bank code of biller %s\n"
+"Solution: Choose a different bank, or edit the existing bank code instead\n"
+"of adding a duplicate one\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/va_generator_source_data.py:0
+#, python-format
+msgid ""
+"\n"
+"Context: Create/update Virtual Account generator source data\n"
+"Database ID: %s\n"
+"Problem: Source record %s (ID %s) is already added to this VA generator\n"
+"Solution: Remove the duplicate source data line, or edit the existing one instead of adding a new one\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/va_biller_merchant_code.py:0
+#, python-format
+msgid ""
+"\n"
+"Context: Create/update Virtual Account merchant biller code\n"
+"Database ID: %s\n"
+"Problem: Biller bank code %s is already used by another biller code of merchant %s\n"
+"Solution: Choose a different biller bank code, or edit the existing biller code instead of adding a duplicate one\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/ir_model.py:0
+#, python-format
+msgid ""
+"\n"
+"Document Type: %s\n"
+"Context: Add Generate VA Wizard\n"
+"Database ID: %s\n"
+"Problem: Model %s is a transient model, so its records do not survive past the transaction and can never be a valid Virtual Account source\n"
+"Solution: Select a non-transient model\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/va_generator.py:0
+#, python-format
+msgid ""
+"\n"
+"Document Type: %s\n"
+"Context: Confirm document\n"
+"Database ID: %s\n"
+"Problem: Biller %s has no Virtual Account code registered for bank %s\n"
+"Solution: Register a bank code for the biller under the selected bank, or choose a different bank/biller combination\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/va_generator.py:0
+#, python-format
+msgid ""
+"\n"
+"Document Type: %s\n"
+"Context: Confirm document\n"
+"Database ID: %s\n"
+"Problem: Merchant %s has no biller code registered for biller %s\n"
+"Solution: Register a biller code for the merchant under the selected biller, or remove the merchant to generate Virtual Account numbers at biller level only\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/va_generator.py:0
+#, python-format
+msgid ""
+"\n"
+"Document Type: %s\n"
+"Context: Confirm document\n"
+"Database ID: %s\n"
+"Problem: No source data has been added\n"
+"Solution: Add at least one source data line before confirming\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/va_generator.py:0
+#, python-format
+msgid ""
+"\n"
+"Document Type: %s\n"
+"Context: Confirm document\n"
+"Database ID: %s\n"
+"Problem: Source data %s could not be resolved into a res.partner record: %s\n"
+"Solution: Fix the generator type's partner resolution Python code so it resolves this source data line into a single res.partner record\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/va_generator_type.py:0
+#, python-format
+msgid ""
+"\n"
+"Document Type: %s\n"
+"Context: Generate VA code\n"
+"Database ID: %s\n"
+"Problem: Execution of python_code failed with error: %s\n"
+"Solution: Fix python_code so it assigns a valid string to the 'result' variable\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/wizards/generate_va.py:0
+#, python-format
+msgid ""
+"\n"
+"Document Type: %s\n"
+"Context: Generate Virtual Account\n"
+"Database ID: %s\n"
+"Problem: Generator type %s is restricted to model %s, but this wizard was launched from model %s\n"
+"Solution: Select a generator type that is not restricted, or is restricted to %s\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/wizards/generate_va.py:0
+#, python-format
+msgid ""
+"\n"
+"Document Type: %s\n"
+"Context: Generate Virtual Account\n"
+"Database ID: %s\n"
+"Problem: No source model could be resolved from the context this wizard was launched from (active_model: %s)\n"
+"Solution: Launch this wizard from a list/form view action so its context carries a valid active_model\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/wizards/generate_va.py:0
+#, python-format
+msgid ""
+"\n"
+"Document Type: %s\n"
+"Context: Generate Virtual Account\n"
+"Database ID: %s\n"
+"Problem: No source record has been selected\n"
+"Solution: Select at least one record before generating Virtual Account\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/va_generator.py:0
+#, python-format
+msgid ""
+"\n"
+"Document Type: %s\n"
+"Context: Generate export file\n"
+"Database ID: %s\n"
+"Problem: Document is not in the done state\n"
+"Solution: Generate the export file only after the document reaches done\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/va_generator_exporter.py:0
+#, python-format
+msgid ""
+"\n"
+"Document Type: %s\n"
+"Context: Generate export file\n"
+"Database ID: %s\n"
+"Problem: Execution of python_code failed with error: %s\n"
+"Solution: Fix python_code so it assigns a list of list/tuple rows to the 'result' variable\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/va_generator.py:0
+#, python-format
+msgid ""
+"\n"
+"Document Type: %s\n"
+"Context: Generate export file\n"
+"Database ID: %s\n"
+"Problem: No exporter has been selected\n"
+"Solution: Select an exporter before generating the export file\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/va_generator_exporter.py:0
+#, python-format
+msgid ""
+"\n"
+"Document Type: %s\n"
+"Context: Generate export file\n"
+"Database ID: %s\n"
+"Problem: python_code assigned a value to 'result' that is not a list of list/tuple rows\n"
+"Solution: Fix python_code so 'result' is a list where each item is a list or tuple\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/va_generator_type.py:0
+#, python-format
+msgid ""
+"\n"
+"Document Type: %s\n"
+"Context: Resolve source partner\n"
+"Database ID: %s\n"
+"Problem: Execution of partner_python_code failed with error: %s\n"
+"Solution: Fix partner_python_code so it assigns a single res.partner record to the 'result' variable\n"
+msgstr ""
+
+#. module: ssi_va
+#: code:addons/ssi_va/models/va_generator_type.py:0
+#, python-format
+msgid ""
+"\n"
+"Document Type: %s\n"
+"Context: Resolve source partner\n"
+"Database ID: %s\n"
+"Problem: partner_python_code did not return a single res.partner record (got: %s)\n"
+"Solution: Fix partner_python_code so it assigns exactly one res.partner record to the 'result' variable\n"
+msgstr ""
+
+#. module: ssi_va
 #: model:ir.model.fields,field_description:ssi_va.field_va_biller_code__va_biller_id
 msgid "# Biller"
 msgstr ""
