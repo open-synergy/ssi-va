@@ -210,3 +210,74 @@ scenarios:
           va_biller_merchant_id: "REC: merchant.id"
           biller_id: "REC: biller_code_a.id"
           merchant_code: "MERA999"
+
+  - name: "va_biller_merchant.code has a meaningful name and is searchable"
+    steps:
+      - step: "Create merchant"
+        action: "create"
+        model: "va_biller_merchant"
+        save_as: "merchant"
+        values:
+          name: "Zq Merchant"
+          code: "/"
+      - step: "Create merchant biller code"
+        action: "create"
+        model: "va_biller_merchant.code"
+        save_as: "merchant_code"
+        values:
+          va_biller_merchant_id: "REC: merchant.id"
+          biller_id: "REC: biller_code_a.id"
+          merchant_code: "ZQMC001"
+      - step: "Assert display_name format"
+        action: "assert"
+        target: "merchant_code"
+        asserts:
+          display_name:
+            type: "value"
+            expected: "Zq Merchant - Biller X - Bank A (BILLERA) (ZQMC001)"
+      - step: "Search by merchant code"
+        action: "search"
+        model: "va_biller_merchant.code"
+        domain:
+          - [
+              "id",
+              "=",
+              "EVAL: min(env['va_biller_merchant.code'].name_search('ZQMC001'))[0]",
+            ]
+          - [
+              "id",
+              "=",
+              "EVAL: max(env['va_biller_merchant.code'].name_search('ZQMC001'))[0]",
+            ]
+          - ["id", "=", "REC: merchant_code.id"]
+        save_as: "found"
+        expect_count: 1
+      - step: "Search by merchant name"
+        action: "search"
+        model: "va_biller_merchant.code"
+        domain:
+          - [
+              "id",
+              "=",
+              "EVAL: min(env['va_biller_merchant.code'].name_search('Zq Merchant'))[0]",
+            ]
+          - [
+              "id",
+              "=",
+              "EVAL: max(env['va_biller_merchant.code'].name_search('Zq Merchant'))[0]",
+            ]
+          - ["id", "=", "REC: merchant_code.id"]
+        save_as: "found"
+        expect_count: 1
+      - step: "Search by unknown text finds nothing"
+        action: "search"
+        model: "va_biller_merchant.code"
+        domain:
+          - [
+              "id",
+              "=",
+              "EVAL: max(env['va_biller_merchant.code'].name_search('Zq Nothing Here') +
+              [(0, '')])[0]",
+            ]
+        save_as: "found"
+        expect_count: 0

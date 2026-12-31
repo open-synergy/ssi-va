@@ -1,6 +1,6 @@
 # Deactivate Virtual Account Generator Exporter
 
-> **Module:** ssi_va\
+> **Module:** `ssi_va`\
 > **Model:** `va_generator_exporter`\
 > **Menu:** Financial Accounting > Configuration > Virtual Account > Generator
 > Exporters\

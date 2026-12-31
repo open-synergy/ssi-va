@@ -57,19 +57,24 @@ class IrModel(models.Model):
         """
         self.ensure_one()
         if self.transient:
-            error_message = """
+            error_message = (
+                _(
+                    """
 Document Type: %s
 Context: Add Generate VA Wizard
 Database ID: %s
 Problem: Model %s is a transient model, so its records do not survive \
 past the transaction and can never be a valid Virtual Account source
 Solution: Select a non-transient model
-""" % (
-                self._description,
-                self.id,
-                self.model,
+"""
+                )
+                % (
+                    self._description,
+                    self.id,
+                    self.model,
+                )
             )
-            raise UserError(_(error_message))
+            raise UserError(error_message)
 
     def _get_va_wizard_binding_criteria(self):
         """Build the domain matching this model's Generate VA bindings.

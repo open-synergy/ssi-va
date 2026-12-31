@@ -69,25 +69,32 @@ class VaGeneratorType(models.Model):
             )
             result = localdict["result"]
         except Exception as error:
-            error_message = """
+            error_message = (
+                _(
+                    """
 Document Type: %s
 Context: Resolve source partner
 Database ID: %s
 Problem: Execution of partner_python_code failed with error: %s
 Solution: Fix partner_python_code so it assigns a single res.partner \
 record to the 'result' variable
-""" % (
-                self._description,
-                self.id,
-                error,
+"""
+                )
+                % (
+                    self._description,
+                    self.id,
+                    error,
+                )
             )
-            raise UserError(_(error_message))
+            raise UserError(error_message)
         if (
             not isinstance(result, models.BaseModel)
             or result._name != "res.partner"
             or len(result) != 1
         ):
-            error_message = """
+            error_message = (
+                _(
+                    """
 Document Type: %s
 Context: Resolve source partner
 Database ID: %s
@@ -95,12 +102,15 @@ Problem: partner_python_code did not return a single res.partner record \
 (got: %s)
 Solution: Fix partner_python_code so it assigns exactly one res.partner \
 record to the 'result' variable
-""" % (
-                self._description,
-                self.id,
-                result,
+"""
+                )
+                % (
+                    self._description,
+                    self.id,
+                    result,
+                )
             )
-            raise UserError(_(error_message))
+            raise UserError(error_message)
         return result
 
     def generate_code(self, extra_localdict=None):
@@ -124,16 +134,21 @@ record to the 'result' variable
             )
             result = localdict["result"]
         except Exception as error:
-            error_message = """
+            error_message = (
+                _(
+                    """
 Document Type: %s
 Context: Generate VA code
 Database ID: %s
 Problem: Execution of python_code failed with error: %s
 Solution: Fix python_code so it assigns a valid string to the 'result' variable
-""" % (
-                self._description,
-                self.id,
-                error,
+"""
+                )
+                % (
+                    self._description,
+                    self.id,
+                    error,
+                )
             )
-            raise UserError(_(error_message))
+            raise UserError(error_message)
         return result

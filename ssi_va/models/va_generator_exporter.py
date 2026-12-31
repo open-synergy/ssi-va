@@ -88,33 +88,43 @@ class VaGeneratorExporter(models.Model):
             )
             result = localdict["result"]
         except Exception as error:
-            error_message = """
+            error_message = (
+                _(
+                    """
 Document Type: %s
 Context: Generate export file
 Database ID: %s
 Problem: Execution of python_code failed with error: %s
 Solution: Fix python_code so it assigns a list of list/tuple rows to the 'result' variable
-""" % (
-                self._description,
-                self.id,
-                error,
+"""
+                )
+                % (
+                    self._description,
+                    self.id,
+                    error,
+                )
             )
-            raise UserError(_(error_message))
+            raise UserError(error_message)
 
         if not isinstance(result, list) or not all(
             isinstance(row, (list, tuple)) for row in result
         ):
-            error_message = """
+            error_message = (
+                _(
+                    """
 Document Type: %s
 Context: Generate export file
 Database ID: %s
 Problem: python_code assigned a value to 'result' that is not a list of list/tuple rows
 Solution: Fix python_code so 'result' is a list where each item is a list or tuple
-""" % (
-                self._description,
-                self.id,
+"""
+                )
+                % (
+                    self._description,
+                    self.id,
+                )
             )
-            raise UserError(_(error_message))
+            raise UserError(error_message)
 
         if self.format == "csv":
             return self._generate_csv_file(result)

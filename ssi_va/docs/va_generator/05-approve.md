@@ -1,6 +1,6 @@
 # Approve Virtual Account Generator
 
-> **Module:** ssi_va\
+> **Module:** `ssi_va`\
 > **Model:** `va_generator`\
 > **Menu:** Financial Accounting > Bank & Cash > VA Generators\
 > **Actor:** approver in group `Virtual Account Generator / Validator` on the currently pending

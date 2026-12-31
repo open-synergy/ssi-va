@@ -1,6 +1,6 @@
 # Activate Virtual Account Biller
 
-> **Module:** ssi_va\
+> **Module:** `ssi_va`\
 > **Model:** `va_biller`\
 > **Menu:** Financial Accounting > Configuration > Virtual Account > Billers\
 > **Actor:** user in group `Virtual Account Biller`\

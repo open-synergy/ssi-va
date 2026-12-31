@@ -1916,3 +1916,100 @@ scenarios:
         as_user: "base.user_admin"
         expect_error:
           type: "UserError"
+
+  - name: "va_generator.source_data has a meaningful name and is searchable"
+    steps:
+      - step: "Create generator type"
+        action: "create"
+        model: "va_generator_type"
+        save_as: "generator_type"
+        values:
+          name: "Sequence Based"
+          code: "/"
+          python_code: 'result = "U1"'
+      - step: "Create biller"
+        action: "create"
+        model: "va_biller"
+        save_as: "biller"
+        values:
+          name: "Biller A"
+          code: "/"
+      - step: "Create VA generator with a known document number"
+        action: "create"
+        model: "va_generator"
+        save_as: "generator"
+        values:
+          name: "ZQ-VAG-001"
+          type_id: "REC: generator_type.id"
+          bank_id: "REC: bank_a.id"
+          biller_id: "REC: biller.id"
+      - step: "Create source data line"
+        action: "create"
+        model: "va_generator.source_data"
+        save_as: "source_data"
+        values:
+          va_generator_id: "REC: generator.id"
+          model_id: "REC: model_res_partner.id"
+          res_id: "REC: partner.id"
+          acc_number: "ZQACC001"
+      - step: "Assert display_name shows document and source record"
+        action: "assert"
+        target: "source_data"
+        asserts:
+          display_name:
+            type: "value"
+            expected: "ZQ-VAG-001 - Test Partner"
+      - step: "Create source data line pointing to a missing record"
+        action: "create"
+        model: "va_generator.source_data"
+        save_as: "orphan_data"
+        values:
+          va_generator_id: "REC: generator.id"
+          model_id: "REC: model_res_partner.id"
+          res_id: 999999999
+      - step: "Assert missing source record falls back to model and ID"
+        action: "assert"
+        target: "orphan_data"
+        asserts:
+          display_name:
+            type: "value"
+            expected: "ZQ-VAG-001 - res.partner,999999999"
+      - step: "Search by document number"
+        action: "search"
+        model: "va_generator.source_data"
+        domain:
+          - - "id"
+            - "in"
+            - - "EVAL: min(env['va_generator.source_data'].name_search('ZQ-VAG-001'))[0]"
+              - "EVAL: max(env['va_generator.source_data'].name_search('ZQ-VAG-001'))[0]"
+        save_as: "found"
+        expect_count: 2
+      - step: "Search by VA number"
+        action: "search"
+        model: "va_generator.source_data"
+        domain:
+          - [
+              "id",
+              "=",
+              "EVAL: min(env['va_generator.source_data'].name_search('ZQACC001'))[0]",
+            ]
+          - [
+              "id",
+              "=",
+              "EVAL: max(env['va_generator.source_data'].name_search('ZQACC001'))[0]",
+            ]
+          - ["id", "=", "REC: source_data.id"]
+        save_as: "found"
+        expect_count: 1
+      - step: "Search by unknown text finds nothing"
+        action: "search"
+        model: "va_generator.source_data"
+        domain:
+          - [
+              "id",
+              "=",
+              "EVAL: max(env['va_generator.source_data'].name_search('Zq Nothing Here')
+              + [(0, '')])[0]",
+            ]
+        save_as: "found"
+        expect_count: 0
