@@ -1,10 +1,9 @@
 # Add Generate VA Wizard
 
-> **Module:** ssi_va\
+> **Module:** `ssi_va`\
 > **Model:** `ir.model`\
 > **Menu:** Settings > Technical > Database Structure > Models\
-> **Actor:** user in group `base.group_system` (Settings)\
-> **Extends:** base — model `ir.model`
+> **Actor:** user in group `base.group_system` (Settings)
 
 ## Pre-Condition
 

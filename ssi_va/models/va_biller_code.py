@@ -2,8 +2,9 @@
 # Copyright 2026 PT. Simetri Sinergi Indonesia
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 
-from odoo import api, fields, models
+from odoo import _, api, fields, models
 from odoo.exceptions import ValidationError
+from odoo.osv import expression
 
 
 class VaBillerCode(models.Model):
@@ -54,16 +55,21 @@ class VaBillerCode(models.Model):
         """
         for record in self.sudo():
             if not record._check_duplicate_bank_id_condition():
-                error_message = """
+                error_message = (
+                    _(
+                        """
 Context: Create/update Virtual Account biller bank code
 Database ID: %s
 Problem: Bank %s is already used by another bank code of biller %s
 Solution: Choose a different bank, or edit the existing bank code instead
 of adding a duplicate one
-""" % (
-                    record.id,
-                    record.bank_id.name,
-                    record.va_biller_id.name,
+"""
+                    )
+                    % (
+                        record.id,
+                        record.bank_id.name,
+                        record.va_biller_id.name,
+                    )
                 )
                 raise ValidationError(error_message)
 
@@ -102,3 +108,40 @@ of adding a duplicate one
             )
             result.append((record.id, name))
         return result
+
+    @api.model
+    def _name_search(
+        self, name="", args=None, operator="ilike", limit=100, name_get_uid=None
+    ):
+        """Search bank codes by biller, bank or biller code.
+
+        An empty search term or a negative operator falls back to the
+        default implementation.
+
+        :param name: text typed in the Many2one dropdown
+        :param args: extra search domain
+        :param operator: comparison operator applied to every column
+        :param limit: maximum number of records to return
+        :param name_get_uid: user used to check access rights
+        :return: matching record IDs
+        """
+        if not name or operator in expression.NEGATIVE_TERM_OPERATORS:
+            return super()._name_search(
+                name,
+                args=args,
+                operator=operator,
+                limit=limit,
+                name_get_uid=name_get_uid,
+            )
+        domain = [
+            "|",
+            "|",
+            ("va_biller_id.name", operator, name),
+            ("bank_id.name", operator, name),
+            ("biller_code", operator, name),
+        ]
+        return self._search(
+            expression.AND([domain, args or []]),
+            limit=limit,
+            access_rights_uid=name_get_uid,
+        )

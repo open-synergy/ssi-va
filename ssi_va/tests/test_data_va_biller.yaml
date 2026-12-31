@@ -200,3 +200,88 @@ scenarios:
           display_name:
             type: "value"
             expected: "Biller A - Bank Central Asia (BCA001)"
+
+  - name: "va_biller.code is searchable by biller, bank and biller code"
+    steps:
+      - step: "Create unrelated bank used by no biller code"
+        action: "create"
+        model: "res.bank"
+        save_as: "bank_unused"
+        values:
+          name: "Zq Unused Bank"
+      - step: "Create searched bank"
+        action: "create"
+        model: "res.bank"
+        save_as: "bank_search"
+        values:
+          name: "Zq Search Bank"
+      - step: "Create searched biller"
+        action: "create"
+        model: "va_biller"
+        save_as: "biller"
+        values:
+          name: "Zq Search Biller"
+          code: "/"
+      - step: "Create searched bank code"
+        action: "create"
+        model: "va_biller.code"
+        save_as: "code"
+        values:
+          va_biller_id: "REC: biller.id"
+          bank_id: "REC: bank_search.id"
+          biller_code: "ZQBC001"
+      - step: "Search by biller name"
+        action: "search"
+        model: "va_biller.code"
+        domain:
+          - [
+              "id",
+              "=",
+              "EVAL: min(env['va_biller.code'].name_search('Zq Search Biller'))[0]",
+            ]
+          - [
+              "id",
+              "=",
+              "EVAL: max(env['va_biller.code'].name_search('Zq Search Biller'))[0]",
+            ]
+          - ["id", "=", "REC: code.id"]
+        save_as: "found"
+        expect_count: 1
+      - step: "Search by bank name"
+        action: "search"
+        model: "va_biller.code"
+        domain:
+          - [
+              "id",
+              "=",
+              "EVAL: min(env['va_biller.code'].name_search('Zq Search Bank'))[0]",
+            ]
+          - [
+              "id",
+              "=",
+              "EVAL: max(env['va_biller.code'].name_search('Zq Search Bank'))[0]",
+            ]
+          - ["id", "=", "REC: code.id"]
+        save_as: "found"
+        expect_count: 1
+      - step: "Search by biller code"
+        action: "search"
+        model: "va_biller.code"
+        domain:
+          - ["id", "=", "EVAL: min(env['va_biller.code'].name_search('ZQBC001'))[0]"]
+          - ["id", "=", "EVAL: max(env['va_biller.code'].name_search('ZQBC001'))[0]"]
+          - ["id", "=", "REC: code.id"]
+        save_as: "found"
+        expect_count: 1
+      - step: "Search by another bank name finds nothing"
+        action: "search"
+        model: "va_biller.code"
+        domain:
+          - [
+              "id",
+              "=",
+              "EVAL: max(env['va_biller.code'].name_search('Zq Unused Bank') + [(0,
+              '')])[0]",
+            ]
+        save_as: "found"
+        expect_count: 0

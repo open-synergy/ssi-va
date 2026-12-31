@@ -1,6 +1,6 @@
 # Create Virtual Account Generator
 
-> **Module:** ssi_va\
+> **Module:** `ssi_va`\
 > **Model:** `va_generator`\
 > **Menu:** Contacts\
 > **Actor:** user in group `Virtual Account Generator / User`\

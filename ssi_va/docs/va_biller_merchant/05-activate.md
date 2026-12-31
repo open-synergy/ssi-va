@@ -1,6 +1,6 @@
 # Activate Virtual Account Biller Merchant
 
-> **Module:** ssi_va\
+> **Module:** `ssi_va`\
 > **Model:** `va_biller_merchant`\
 > **Menu:** Financial Accounting > Configuration > Virtual Account > Biller Merchants\
 > **Actor:** user in group `Virtual Account Biller Merchant`\

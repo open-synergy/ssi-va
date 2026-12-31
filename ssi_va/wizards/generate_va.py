@@ -141,7 +141,9 @@ class GenerateVa(models.TransientModel):
             else self.env["ir.model"]
         )
         if not active_model or not model:
-            error_message = """
+            error_message = (
+                _(
+                    """
 Document Type: %s
 Context: Generate Virtual Account
 Database ID: %s
@@ -149,12 +151,15 @@ Problem: No source model could be resolved from the context this \
 wizard was launched from (active_model: %s)
 Solution: Launch this wizard from a list/form view action so its \
 context carries a valid active_model
-""" % (
-                self._description,
-                self.id,
-                active_model,
+"""
+                )
+                % (
+                    self._description,
+                    self.id,
+                    active_model,
+                )
             )
-            raise UserError(_(error_message))
+            raise UserError(error_message)
         return model
 
     def _get_source_res_ids(self):
@@ -168,17 +173,22 @@ context carries a valid active_model
         self.ensure_one()
         active_ids = self.env.context.get("active_ids", [])
         if not active_ids:
-            error_message = """
+            error_message = (
+                _(
+                    """
 Document Type: %s
 Context: Generate Virtual Account
 Database ID: %s
 Problem: No source record has been selected
 Solution: Select at least one record before generating Virtual Account
-""" % (
-                self._description,
-                self.id,
+"""
+                )
+                % (
+                    self._description,
+                    self.id,
+                )
             )
-            raise UserError(_(error_message))
+            raise UserError(error_message)
         return active_ids
 
     def _check_type_id(self):
@@ -191,7 +201,9 @@ Solution: Select at least one record before generating Virtual Account
         source_model = self._get_source_model()
         restrict_model = self.type_id.model_id
         if restrict_model and restrict_model != source_model:
-            error_message = """
+            error_message = (
+                _(
+                    """
 Document Type: %s
 Context: Generate Virtual Account
 Database ID: %s
@@ -199,15 +211,18 @@ Problem: Generator type %s is restricted to model %s, but this wizard \
 was launched from model %s
 Solution: Select a generator type that is not restricted, or is \
 restricted to %s
-""" % (
-                self._description,
-                self.id,
-                self.type_id.name,
-                restrict_model.model,
-                source_model.model,
-                source_model.model,
+"""
+                )
+                % (
+                    self._description,
+                    self.id,
+                    self.type_id.name,
+                    restrict_model.model,
+                    source_model.model,
+                    source_model.model,
+                )
             )
-            raise UserError(_(error_message))
+            raise UserError(error_message)
 
     def _prepare_va_generator_data(self):
         """Build the ``create()`` values for the resulting va_generator.

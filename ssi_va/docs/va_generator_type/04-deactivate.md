@@ -1,6 +1,6 @@
 # Deactivate Virtual Account Generator Type
 
-> **Module:** ssi_va\
+> **Module:** `ssi_va`\
 > **Model:** `va_generator_type`\
 > **Menu:** Financial Accounting > Configuration > Virtual Account > Generator Types\
 > **Actor:** user in group `Virtual Account Generator Type`\

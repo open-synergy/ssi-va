@@ -163,6 +163,7 @@ odoo.define("ssi_va.ir_model_tour", function (require) {
             {
                 content: "Click Add Generate VA Wizard again",
                 trigger: ".o_statusbar_buttons button[name='action_create_va_wizard']",
+                extra_trigger: ".o_form_view",
             },
             {
                 // Same gate as above, for the same reason: the navigation of

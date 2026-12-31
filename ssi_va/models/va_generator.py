@@ -231,17 +231,22 @@ class VaGenerator(models.Model):
         """
         self.ensure_one()
         if not self.source_data_ids:
-            error_message = """
+            error_message = (
+                _(
+                    """
 Document Type: %s
 Context: Confirm document
 Database ID: %s
 Problem: No source data has been added
 Solution: Add at least one source data line before confirming
-""" % (
-                self._description,
-                self.id,
+"""
+                )
+                % (
+                    self._description,
+                    self.id,
+                )
             )
-            raise UserError(_(error_message))
+            raise UserError(error_message)
 
     @ssi_decorator.pre_confirm_check()
     def _15_check_biller_bank_id(self):
@@ -256,20 +261,25 @@ Solution: Add at least one source data line before confirming
         if not self.biller_id.bank_code_ids.filtered(
             lambda line: line.bank_id == self.bank_id
         ):
-            error_message = """
+            error_message = (
+                _(
+                    """
 Document Type: %s
 Context: Confirm document
 Database ID: %s
 Problem: Biller %s has no Virtual Account code registered for bank %s
 Solution: Register a bank code for the biller under the selected \
 bank, or choose a different bank/biller combination
-""" % (
-                self._description,
-                self.id,
-                self.biller_id.name,
-                self.bank_id.name,
+"""
+                )
+                % (
+                    self._description,
+                    self.id,
+                    self.biller_id.name,
+                    self.bank_id.name,
+                )
             )
-            raise UserError(_(error_message))
+            raise UserError(error_message)
 
     @ssi_decorator.pre_confirm_check()
     def _20_check_merchant_biller_code(self):
@@ -285,7 +295,9 @@ bank, or choose a different bank/biller combination
         if not self.merchant_id:
             return
         if not self._get_merchant_biller_code_lines():
-            error_message = """
+            error_message = (
+                _(
+                    """
 Document Type: %s
 Context: Confirm document
 Database ID: %s
@@ -293,13 +305,16 @@ Problem: Merchant %s has no biller code registered for biller %s
 Solution: Register a biller code for the merchant under the selected \
 biller, or remove the merchant to generate Virtual Account numbers at \
 biller level only
-""" % (
-                self._description,
-                self.id,
-                self.merchant_id.name,
-                self.biller_id.name,
+"""
+                )
+                % (
+                    self._description,
+                    self.id,
+                    self.merchant_id.name,
+                    self.biller_id.name,
+                )
             )
-            raise UserError(_(error_message))
+            raise UserError(error_message)
 
     @ssi_decorator.pre_confirm_check()
     def _30_check_partner(self):
@@ -318,20 +333,25 @@ biller level only
                     extra_localdict=self._get_partner_localdict(source)
                 )
             except Exception as error:
-                error_message = """
+                error_message = (
+                    _(
+                        """
 Document Type: %s
 Context: Confirm document
 Database ID: %s
 Problem: Source data %s could not be resolved into a res.partner record: %s
 Solution: Fix the generator type's partner resolution Python code so it \
 resolves this source data line into a single res.partner record
-""" % (
-                    self._description,
-                    self.id,
-                    source.display_name,
-                    error,
+"""
+                    )
+                    % (
+                        self._description,
+                        self.id,
+                        source.display_name,
+                        error,
+                    )
                 )
-                raise UserError(_(error_message))
+                raise UserError(error_message)
 
     def _get_merchant_biller_code_lines(self):
         """Find the merchant code lines matching the selected biller/bank.
@@ -735,29 +755,39 @@ resolves this source data line into a single res.partner record
         """
         self.ensure_one()
         if self.state != "done":
-            error_message = """
+            error_message = (
+                _(
+                    """
 Document Type: %s
 Context: Generate export file
 Database ID: %s
 Problem: Document is not in the done state
 Solution: Generate the export file only after the document reaches done
-""" % (
-                self._description,
-                self.id,
+"""
+                )
+                % (
+                    self._description,
+                    self.id,
+                )
             )
-            raise UserError(_(error_message))
+            raise UserError(error_message)
         if not self.exporter_id:
-            error_message = """
+            error_message = (
+                _(
+                    """
 Document Type: %s
 Context: Generate export file
 Database ID: %s
 Problem: No exporter has been selected
 Solution: Select an exporter before generating the export file
-""" % (
-                self._description,
-                self.id,
+"""
+                )
+                % (
+                    self._description,
+                    self.id,
+                )
             )
-            raise UserError(_(error_message))
+            raise UserError(error_message)
         content = self.exporter_id.generate_file(
             extra_localdict=self._get_export_file_localdict()
         )

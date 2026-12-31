@@ -2,8 +2,9 @@
 # Copyright 2026 PT. Simetri Sinergi Indonesia
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 
-from odoo import api, fields, models
+from odoo import _, api, fields, models
 from odoo.exceptions import ValidationError
+from odoo.osv import expression
 
 
 class VaGeneratorSourceData(models.Model):
@@ -125,16 +126,21 @@ class VaGeneratorSourceData(models.Model):
         """
         for record in self.sudo():
             if not record._check_duplicate_source_data_condition():
-                error_message = """
+                error_message = (
+                    _(
+                        """
 Context: Create/update Virtual Account generator source data
 Database ID: %s
 Problem: Source record %s (ID %s) is already added to this VA generator
 Solution: Remove the duplicate source data line, or edit the existing \
 one instead of adding a new one
-""" % (
-                    record.id,
-                    record.model_id.name,
-                    record.res_id,
+"""
+                    )
+                    % (
+                        record.id,
+                        record.model_id.name,
+                        record.res_id,
+                    )
                 )
                 raise ValidationError(error_message)
 
@@ -158,3 +164,70 @@ one instead of adding a new one
             ]
         )
         return not duplicate
+
+    def name_get(self):
+        """Build a display name from the document and the source record.
+
+        Overridden so this model reads informatively when selected
+        from a Many2one dropdown.
+
+        :return: list of ``(id, name)`` tuples
+        """
+        result = []
+        for record in self:
+            name = "%s - %s" % (
+                record.va_generator_id.name or "/",
+                record._get_source_display_name(),
+            )
+            result.append((record.id, name))
+        return result
+
+    def _get_source_display_name(self):
+        """Return the display name of the source record of this line.
+
+        Falls back to ``<model_name>,<res_id>`` when the source model
+        is not registered or the source record no longer exists.
+
+        :return: display name string
+        """
+        self.ensure_one()
+        if self.model_name in self.env:
+            source = self.env[self.model_name].sudo().browse(self.res_id).exists()
+            if source:
+                return source.display_name
+        return "%s,%s" % (self.model_name, self.res_id)
+
+    @api.model
+    def _name_search(
+        self, name="", args=None, operator="ilike", limit=100, name_get_uid=None
+    ):
+        """Search by document number or VA number.
+
+        An empty search term or a negative operator falls back to the
+        default implementation.
+
+        :param name: text typed in the Many2one dropdown
+        :param args: extra search domain
+        :param operator: comparison operator applied to every column
+        :param limit: maximum number of records to return
+        :param name_get_uid: user used to check access rights
+        :return: matching record IDs
+        """
+        if not name or operator in expression.NEGATIVE_TERM_OPERATORS:
+            return super()._name_search(
+                name,
+                args=args,
+                operator=operator,
+                limit=limit,
+                name_get_uid=name_get_uid,
+            )
+        domain = [
+            "|",
+            ("va_generator_id.name", operator, name),
+            ("acc_number", operator, name),
+        ]
+        return self._search(
+            expression.AND([domain, args or []]),
+            limit=limit,
+            access_rights_uid=name_get_uid,
+        )
